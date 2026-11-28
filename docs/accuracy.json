@@ -2,28 +2,34 @@
  "window_days": 60,
  "per_lead": [
   {
+   "lead": 1,
+   "mae_ore": 10.6,
+   "coverage": 1.0,
+   "n_hours": 24
+  },
+  {
    "lead": 2,
-   "mae_ore": 36.8,
-   "coverage": 0.78,
-   "n_hours": 504
+   "mae_ore": 35.6,
+   "coverage": 0.79,
+   "n_hours": 528
   },
   {
    "lead": 3,
-   "mae_ore": 40.4,
+   "mae_ore": 39.1,
+   "coverage": 0.82,
+   "n_hours": 504
+  },
+  {
+   "lead": 4,
+   "mae_ore": 45.3,
    "coverage": 0.81,
    "n_hours": 480
   },
   {
-   "lead": 4,
-   "mae_ore": 46.1,
-   "coverage": 0.81,
-   "n_hours": 456
-  },
-  {
    "lead": 5,
-   "mae_ore": 50.0,
-   "coverage": 0.79,
-   "n_hours": 432
+   "mae_ore": 49.4,
+   "coverage": 0.8,
+   "n_hours": 456
   },
   {
    "lead": 6,
@@ -33,9 +39,9 @@
   },
   {
    "lead": 7,
-   "mae_ore": 45.2,
+   "mae_ore": 44.9,
    "coverage": 0.75,
-   "n_hours": 408
+   "n_hours": 432
   }
  ]
 }
