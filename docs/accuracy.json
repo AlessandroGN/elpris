@@ -9,39 +9,39 @@
   },
   {
    "lead": 2,
-   "mae_ore": 36.0,
-   "coverage": 0.8,
-   "n_hours": 648
+   "mae_ore": 35.5,
+   "coverage": 0.81,
+   "n_hours": 672
   },
   {
    "lead": 3,
-   "mae_ore": 38.9,
+   "mae_ore": 37.9,
    "coverage": 0.84,
-   "n_hours": 624
+   "n_hours": 648
   },
   {
    "lead": 4,
-   "mae_ore": 45.4,
-   "coverage": 0.81,
-   "n_hours": 600
+   "mae_ore": 45.3,
+   "coverage": 0.79,
+   "n_hours": 624
   },
   {
    "lead": 5,
-   "mae_ore": 47.8,
-   "coverage": 0.77,
-   "n_hours": 576
+   "mae_ore": 46.4,
+   "coverage": 0.78,
+   "n_hours": 600
   },
   {
    "lead": 6,
-   "mae_ore": 55.3,
-   "coverage": 0.71,
-   "n_hours": 552
+   "mae_ore": 53.4,
+   "coverage": 0.72,
+   "n_hours": 576
   },
   {
    "lead": 7,
-   "mae_ore": 47.9,
-   "coverage": 0.74,
-   "n_hours": 528
+   "mae_ore": 48.2,
+   "coverage": 0.75,
+   "n_hours": 552
   }
  ]
 }
