@@ -3,39 +3,39 @@
  "per_lead": [
   {
    "lead": 1,
-   "mae_ore": 18.5,
+   "mae_ore": 14.1,
    "coverage": 1.0,
-   "n_hours": 96
+   "n_hours": 72
   },
   {
    "lead": 2,
-   "mae_ore": 35.4,
+   "mae_ore": 35.2,
    "coverage": 0.82,
-   "n_hours": 696
+   "n_hours": 720
   },
   {
    "lead": 3,
-   "mae_ore": 37.7,
+   "mae_ore": 37.3,
    "coverage": 0.85,
-   "n_hours": 672
+   "n_hours": 696
   },
   {
    "lead": 4,
-   "mae_ore": 44.0,
+   "mae_ore": 43.2,
    "coverage": 0.8,
-   "n_hours": 648
+   "n_hours": 672
   },
   {
    "lead": 5,
-   "mae_ore": 44.9,
+   "mae_ore": 45.1,
    "coverage": 0.79,
-   "n_hours": 624
+   "n_hours": 648
   },
   {
    "lead": 6,
-   "mae_ore": 52.1,
-   "coverage": 0.73,
-   "n_hours": 600
+   "mae_ore": 53.0,
+   "coverage": 0.71,
+   "n_hours": 624
   },
   {
    "lead": 7,
