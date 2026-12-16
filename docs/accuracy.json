@@ -3,9 +3,9 @@
  "per_lead": [
   {
    "lead": 1,
-   "mae_ore": 21.4,
-   "coverage": 0.81,
-   "n_hours": 288
+   "mae_ore": 22.5,
+   "coverage": 0.79,
+   "n_hours": 264
   },
   {
    "lead": 2,
