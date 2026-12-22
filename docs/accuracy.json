@@ -11,37 +11,37 @@
    "lead": 2,
    "mae_ore": 32.6,
    "coverage": 0.8,
-   "n_hours": 1056
+   "n_hours": 1080
   },
   {
    "lead": 3,
-   "mae_ore": 35.4,
+   "mae_ore": 35.2,
+   "coverage": 0.76,
+   "n_hours": 1056
+  },
+  {
+   "lead": 4,
+   "mae_ore": 39.7,
    "coverage": 0.77,
    "n_hours": 1032
   },
   {
-   "lead": 4,
-   "mae_ore": 39.9,
-   "coverage": 0.77,
+   "lead": 5,
+   "mae_ore": 44.9,
+   "coverage": 0.73,
    "n_hours": 1008
   },
   {
-   "lead": 5,
-   "mae_ore": 45.5,
-   "coverage": 0.72,
+   "lead": 6,
+   "mae_ore": 55.0,
+   "coverage": 0.64,
    "n_hours": 984
   },
   {
-   "lead": 6,
-   "mae_ore": 54.6,
-   "coverage": 0.65,
-   "n_hours": 960
-  },
-  {
    "lead": 7,
-   "mae_ore": 49.3,
-   "coverage": 0.75,
-   "n_hours": 672
+   "mae_ore": 51.9,
+   "coverage": 0.73,
+   "n_hours": 696
   }
  ]
 }
